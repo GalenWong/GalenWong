@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [Bluebird](https://www.youtube.com/watch?v=3Om6Ztel34Y)
-- [周杰倫 Jay Chou【愛在西元前 Love before AD】Official MV](https://www.youtube.com/watch?v=5XK2C9w6oVk)
-- [周杰倫 Jay Chou【說了再見 Say Goodbye】Official MV](https://www.youtube.com/watch?v=KKsioz-zaZY)
-- [周杰倫 Jay Chou【楓Maple Leaf 】-Official Music Video](https://www.youtube.com/watch?v=qzwsQTY-99o)
+- [Monochrome](https://www.youtube.com/watch?v=EQdY3uHSYN4)
+- [just forget](https://www.youtube.com/watch?v=YeS3PDfUeqM)
 - [大雨](https://www.youtube.com/watch?v=z5RK8SWg0WU)
+- [陳奕迅 Eason Chan - 陀飛輪 (Official Music Video)](https://www.youtube.com/watch?v=URUIcYDq3_I)
+- [茄子蛋EggPlantEgg - 恰似你的溫柔Just Like Your Tenderness (Official Audio)](https://www.youtube.com/watch?v=Sv0OblpjrOw)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
