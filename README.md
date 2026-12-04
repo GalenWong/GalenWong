@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [Bluebird](https://www.youtube.com/watch?v=3Om6Ztel34Y)
-- [Sunset Rollercoaster - Jinji Kikko (Full EP), 2016](https://www.youtube.com/watch?v=d1REzQ75COs)
-- [Official髭男dism - パラボラ［Official Video］](https://www.youtube.com/watch?v=pkoxFpmiCWo)
 - [Sunset Rollercoaster - Believe U (Official Video), 2026](https://www.youtube.com/watch?v=nXSGLcdlc24)
-- [フレデリック「オドループ」Music Video | Frederic "oddloop"](https://www.youtube.com/watch?v=PCp2iXA1uLE)
+- [Sunset Rollercoaster - 我是一隻魚 I’m a fish (Cover), 2019](https://www.youtube.com/watch?v=zPoId89NOM4)
+- [Bluebird](https://www.youtube.com/watch?v=3Om6Ztel34Y)
+- [做了一場夢](https://www.youtube.com/watch?v=ZoouMWmF71g)
+- [Dreaming](https://www.youtube.com/watch?v=DFVuYoDVS_g)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
