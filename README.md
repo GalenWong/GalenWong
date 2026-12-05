@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [Sunset Rollercoaster - Believe U (Official Video), 2026](https://www.youtube.com/watch?v=nXSGLcdlc24)
-- [Sunset Rollercoaster - 我是一隻魚 I’m a fish (Cover), 2019](https://www.youtube.com/watch?v=zPoId89NOM4)
+- [周杰倫 Jay Chou【愛在西元前 Love before AD】Official MV](https://www.youtube.com/watch?v=5XK2C9w6oVk)
+- [國蛋GorDoN《睡吧寶貝》Official Live Video 正式釋出](https://www.youtube.com/watch?v=1Hpq7ndSi34)
+- [陳奕迅 2003 Concert Part 30 - 綿綿](https://www.youtube.com/watch?v=ZubZE27nWU8)
+- [張震嶽 ayal komod【搬家 Sadly Moving On】Official Music Video(4K)](https://www.youtube.com/watch?v=tt_JXfBIiBM)
 - [Bluebird](https://www.youtube.com/watch?v=3Om6Ztel34Y)
-- [做了一場夢](https://www.youtube.com/watch?v=ZoouMWmF71g)
-- [Dreaming](https://www.youtube.com/watch?v=DFVuYoDVS_g)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
