@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [周杰倫 Jay Chou【愛在西元前 Love before AD】Official MV](https://www.youtube.com/watch?v=5XK2C9w6oVk)
-- [國蛋GorDoN《睡吧寶貝》Official Live Video 正式釋出](https://www.youtube.com/watch?v=1Hpq7ndSi34)
-- [陳奕迅 2003 Concert Part 30 - 綿綿](https://www.youtube.com/watch?v=ZubZE27nWU8)
-- [張震嶽 ayal komod【搬家 Sadly Moving On】Official Music Video(4K)](https://www.youtube.com/watch?v=tt_JXfBIiBM)
-- [Bluebird](https://www.youtube.com/watch?v=3Om6Ztel34Y)
+- [[avex官方] 唐禹哲 灰色河堤 (MV完整版)](https://www.youtube.com/watch?v=seeGb9n2D00)
+- [HEARTSTEEL - Live My Life ft. Anderson .Paak, BAEKHYUN, Connor Price, Nic D (Official Music Video)](https://www.youtube.com/watch?v=gMkuV5hh7-s)
+- [劉若英 René Liu【後來 Later】Official Music Video](https://www.youtube.com/watch?v=t0igPuDjYUE)
+- [側田 Justin Lo -《命硬》 Official MV](https://www.youtube.com/watch?v=E9BgBB0JQ8E)
+- [側田 Justin Lo  - 《美麗之最》Official MV](https://www.youtube.com/watch?v=SujkxLDOD78)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
