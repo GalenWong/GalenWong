@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
+- [周杰倫 Jay Chou【愛在西元前 Love before AD】Official MV](https://www.youtube.com/watch?v=5XK2C9w6oVk)
 - [國蛋GorDoN《睡吧寶貝》Official Live Video 正式釋出](https://www.youtube.com/watch?v=1Hpq7ndSi34)
-- [YeYe - ゆらゆら（Official Music Video）](https://www.youtube.com/watch?v=StkLx0e4f6c)
-- [王詩安 Diana Wang - 愛存在 Love Still Exists (Official 高畫質HD官方完整版MV)](https://www.youtube.com/watch?v=Qu1ZTCEw6wg)
-- [Sunset Rollercoaster - Let There Be Light Again (Single), 2021](https://www.youtube.com/watch?v=03uDc9m4NcQ)
-- [TANK [給我你的愛 Give me your love] Official Music Video](https://www.youtube.com/watch?v=9CInTGdSTf0)
+- [張震嶽 ayal komod【搬家 Sadly Moving On】Official Music Video(4K)](https://www.youtube.com/watch?v=tt_JXfBIiBM)
+- [【顏社】二十一週年紀念單曲 - K21 Cypher：饒舌歌](https://www.youtube.com/watch?v=jFrJtmakn-M)
+- [房東的貓-《雲煙成雨》](https://www.youtube.com/watch?v=EDqAtuJfDMk)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
