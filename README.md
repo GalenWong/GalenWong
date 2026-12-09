@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
+- [YeYe - ゆらゆら（Official Music Video）](https://www.youtube.com/watch?v=StkLx0e4f6c)
 - [周杰倫 Jay Chou【愛在西元前 Love before AD】Official MV](https://www.youtube.com/watch?v=5XK2C9w6oVk)
-- [國蛋GorDoN《睡吧寶貝》Official Live Video 正式釋出](https://www.youtube.com/watch?v=1Hpq7ndSi34)
-- [張震嶽 ayal komod【搬家 Sadly Moving On】Official Music Video(4K)](https://www.youtube.com/watch?v=tt_JXfBIiBM)
-- [【顏社】二十一週年紀念單曲 - K21 Cypher：饒舌歌](https://www.youtube.com/watch?v=jFrJtmakn-M)
-- [房東的貓-《雲煙成雨》](https://www.youtube.com/watch?v=EDqAtuJfDMk)
+- [周杰倫 Jay Chou【楓Maple Leaf 】-Official Music Video](https://www.youtube.com/watch?v=qzwsQTY-99o)
+- [Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open [Official Video]](https://www.youtube.com/watch?v=adLGHcj_fmA)
+- [溫室雜草 Easy Weeds【亞細亞的完美人生 Asian Idiot】Official Music Video](https://www.youtube.com/watch?v=4DNRFl3yTRs)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
