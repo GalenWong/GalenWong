@@ -80,10 +80,10 @@ studied in
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
 - [溫室雜草 Easy Weeds【亞細亞的完美人生 Asian Idiot】Official Music Video](https://www.youtube.com/watch?v=4DNRFl3yTRs)
-- [YOGEE NEW WAVES - Night Picnic (Official Music Video)](https://www.youtube.com/watch?v=H9xLsAgf_xg)
-- [Blueburn - Diane【Official Music Video】](https://www.youtube.com/watch?v=yYkWkAzAGaY)
-- [Hotbox+療程 - Cook the Vibe Version](https://www.youtube.com/watch?v=MlnVdZKnFyY)
 - [9m88 - Tell Me (Prod. by Mitsu the Beats)](https://www.youtube.com/watch?v=qWEsv4DJddE)
+- [Khalil Fong (方大同) - Special Person (特別的人) Official Music Video](https://www.youtube.com/watch?v=IscPlLsh6iU)
+- [Hotbox+療程 - Cook the Vibe Version](https://www.youtube.com/watch?v=MlnVdZKnFyY)
+- [紐約鄰居](https://www.youtube.com/watch?v=vCYMvJKyL5I)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
