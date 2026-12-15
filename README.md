@@ -80,10 +80,10 @@ studied in
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
 - [溫室雜草 Easy Weeds【亞細亞的完美人生 Asian Idiot】Official Music Video](https://www.youtube.com/watch?v=4DNRFl3yTRs)
+- [美秀集團 Amazing Show－馬克吐溫 Mark Twain【Official Music Video】](https://www.youtube.com/watch?v=wBScjyf6qns)
+- [icyball 冰球樂團 - 醉後喜歡我 (Official Video)](https://www.youtube.com/watch?v=3OHT350Acj4)
+- [張宇 Phil Chang -  給你們 To You (官方完整版MV)](https://www.youtube.com/watch?v=0OSXMi9_WBQ)
 - [Khalil Fong (方大同) - Special Person (特別的人) Official Music Video](https://www.youtube.com/watch?v=IscPlLsh6iU)
-- [YOGEE NEW WAVES - Night Picnic (Official Music Video)](https://www.youtube.com/watch?v=H9xLsAgf_xg)
-- [9m88 - Tell Me (Prod. by Mitsu the Beats)](https://www.youtube.com/watch?v=qWEsv4DJddE)
-- [Blueburn - Diane【Official Music Video】](https://www.youtube.com/watch?v=yYkWkAzAGaY)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
