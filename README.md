@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [溫室雜草 Easy Weeds【亞細亞的完美人生 Asian Idiot】Official Music Video](https://www.youtube.com/watch?v=4DNRFl3yTRs)
-- [美秀集團 Amazing Show－馬克吐溫 Mark Twain【Official Music Video】](https://www.youtube.com/watch?v=wBScjyf6qns)
-- [icyball 冰球樂團 - 醉後喜歡我 (Official Video)](https://www.youtube.com/watch?v=3OHT350Acj4)
-- [張宇 Phil Chang -  給你們 To You (官方完整版MV)](https://www.youtube.com/watch?v=0OSXMi9_WBQ)
 - [Khalil Fong (方大同) - Special Person (特別的人) Official Music Video](https://www.youtube.com/watch?v=IscPlLsh6iU)
+- [美秀集團 Amazing Show－馬克吐溫 Mark Twain【Official Music Video】](https://www.youtube.com/watch?v=wBScjyf6qns)
+- [美秀集團 Amazing Show－米兒 Mia【Official Music Video】 feat.鄭小韻](https://www.youtube.com/watch?v=nVjVpX3gRWk)
+- [Hotbox+療程 - Cook the Vibe Version](https://www.youtube.com/watch?v=MlnVdZKnFyY)
+- [MC HotDog 熱狗 feat. 關彥淳 Miaca Kuan【輕熟女27 Woman27】Official Music Video](https://www.youtube.com/watch?v=BMCGpXT69vQ)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
