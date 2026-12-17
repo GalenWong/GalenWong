@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
+- [羊文学 - more than words / THE FIRST TAKE](https://www.youtube.com/watch?v=pxI0I3NX3K0)
 - [Khalil Fong (方大同) - Special Person (特別的人) Official Music Video](https://www.youtube.com/watch?v=IscPlLsh6iU)
+- [YOASOBI - 群青  / THE FIRST TAKE](https://www.youtube.com/watch?v=NyUTYwZe_l4)
 - [美秀集團 Amazing Show－馬克吐溫 Mark Twain【Official Music Video】](https://www.youtube.com/watch?v=wBScjyf6qns)
-- [美秀集團 Amazing Show－米兒 Mia【Official Music Video】 feat.鄭小韻](https://www.youtube.com/watch?v=nVjVpX3gRWk)
-- [Hotbox+療程 - Cook the Vibe Version](https://www.youtube.com/watch?v=MlnVdZKnFyY)
-- [MC HotDog 熱狗 feat. 關彥淳 Miaca Kuan【輕熟女27 Woman27】Official Music Video](https://www.youtube.com/watch?v=BMCGpXT69vQ)
+- [LiSA×Uru - 再会 (produced by Ayase) / THE FIRST TAKE](https://www.youtube.com/watch?v=impSuIygMiQ)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
