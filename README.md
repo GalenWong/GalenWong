@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [古巨基 Leo Ku -《必殺技》Official MV](https://www.youtube.com/watch?v=dTSQZRFaNTI)
-- [海屿你](https://www.youtube.com/watch?v=tc4k170HmCY)
-- [陳奕迅-失戀太少](https://www.youtube.com/watch?v=hmcaPDonqwE)
-- [milet「hanare banare」Music Video](https://www.youtube.com/watch?v=27NCxSQLm3s)
-- [LUCKY TAPES - MOON  (Official Music Video)](https://www.youtube.com/watch?v=lavGP8BMLHo)
+- [紐約鄰居](https://www.youtube.com/watch?v=vCYMvJKyL5I)
+- [孫燕姿 Sun Yan-Zi - 隱形人 Invisible (official 官方完整版MV)](https://www.youtube.com/watch?v=RsvKQtCmgzQ)
+- [劉力揚 Jeno Liu [禮物 Gift] Official MV](https://www.youtube.com/watch?v=OeomzeIlgMQ)
+- [宇多田ヒカル - First Love / THE FIRST TAKE](https://www.youtube.com/watch?v=iBUV7dxGhno)
+- [孫燕姿 Sun Yan-Zi - 我的愛 My Love (華納 official 官方完整版MV)](https://www.youtube.com/watch?v=qyMm2-XsCB4)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
