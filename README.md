@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [紐約鄰居](https://www.youtube.com/watch?v=vCYMvJKyL5I)
-- [孫燕姿 Sun Yan-Zi - 隱形人 Invisible (official 官方完整版MV)](https://www.youtube.com/watch?v=RsvKQtCmgzQ)
-- [劉力揚 Jeno Liu [禮物 Gift] Official MV](https://www.youtube.com/watch?v=OeomzeIlgMQ)
-- [宇多田ヒカル - First Love / THE FIRST TAKE](https://www.youtube.com/watch?v=iBUV7dxGhno)
-- [孫燕姿 Sun Yan-Zi - 我的愛 My Love (華納 official 官方完整版MV)](https://www.youtube.com/watch?v=qyMm2-XsCB4)
+- [羊文学 - more than words / THE FIRST TAKE](https://www.youtube.com/watch?v=pxI0I3NX3K0)
+- [李聖傑 Sam Lee【痴心絕對 Devotion Love】Official Music Video](https://www.youtube.com/watch?v=7NIsBeVRAgk)
+- [milet×Aimer×幾田りら - おもかげ (produced by Vaundy) / THE FIRST TAKE](https://www.youtube.com/watch?v=Z2Z9V-4DMGw)
+- [YOASOBI - 群青  / THE FIRST TAKE](https://www.youtube.com/watch?v=NyUTYwZe_l4)
+- [徐佳瑩 LaLa【失落沙洲】[Official Music Video]](https://www.youtube.com/watch?v=Ie1KcGvBN_k)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
