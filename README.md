@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [羊文学 - more than words / THE FIRST TAKE](https://www.youtube.com/watch?v=pxI0I3NX3K0)
-- [李聖傑 Sam Lee【痴心絕對 Devotion Love】Official Music Video](https://www.youtube.com/watch?v=7NIsBeVRAgk)
-- [milet×Aimer×幾田りら - おもかげ (produced by Vaundy) / THE FIRST TAKE](https://www.youtube.com/watch?v=Z2Z9V-4DMGw)
-- [YOASOBI - 群青  / THE FIRST TAKE](https://www.youtube.com/watch?v=NyUTYwZe_l4)
-- [徐佳瑩 LaLa【失落沙洲】[Official Music Video]](https://www.youtube.com/watch?v=Ie1KcGvBN_k)
+- [防不勝防](https://www.youtube.com/watch?v=R5FY19iSkvo)
+- [孫燕姿 YanZi Sun– 克卜勒 (Official Music Video)](https://www.youtube.com/watch?v=ppvqjPkQ0BY)
+- [孫燕姿 Sun Yan-Zi -  逆光 Against The Light (official 官方完整版MV)](https://www.youtube.com/watch?v=JCqJcK3v4q0)
+- [張惠妹 A-Mei - 我最親愛的 My Dearest (official官方完整版MV)](https://www.youtube.com/watch?v=TVjsnSJlULg)
+- [莫文蔚 Karen Mok【陰天 Overcast】Official Music Video](https://www.youtube.com/watch?v=tYWufUugeUc)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
