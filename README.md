@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
+- [任我行](https://www.youtube.com/watch?v=EuuYI1vc7ak)
+- [告五人Accusefive【獨角獸】 官方歌詞版MV(Official Lyric Video)](https://www.youtube.com/watch?v=o5muvc-LOlA)
+- [Yesterday](https://www.youtube.com/watch?v=Krs1q8zmaJw)
 - [防不勝防](https://www.youtube.com/watch?v=R5FY19iSkvo)
-- [孫燕姿 YanZi Sun– 克卜勒 (Official Music Video)](https://www.youtube.com/watch?v=ppvqjPkQ0BY)
-- [孫燕姿 Sun Yan-Zi -  逆光 Against The Light (official 官方完整版MV)](https://www.youtube.com/watch?v=JCqJcK3v4q0)
-- [張惠妹 A-Mei - 我最親愛的 My Dearest (official官方完整版MV)](https://www.youtube.com/watch?v=TVjsnSJlULg)
-- [莫文蔚 Karen Mok【陰天 Overcast】Official Music Video](https://www.youtube.com/watch?v=tYWufUugeUc)
+- [藍又時Shadya Lan【倫敦的愛情】Official 完整版MV](https://www.youtube.com/watch?v=oxKeSS5sKmw)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
