@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [任我行](https://www.youtube.com/watch?v=EuuYI1vc7ak)
-- [告五人Accusefive【獨角獸】 官方歌詞版MV(Official Lyric Video)](https://www.youtube.com/watch?v=o5muvc-LOlA)
-- [Yesterday](https://www.youtube.com/watch?v=Krs1q8zmaJw)
-- [防不勝防](https://www.youtube.com/watch?v=R5FY19iSkvo)
-- [藍又時Shadya Lan【倫敦的愛情】Official 完整版MV](https://www.youtube.com/watch?v=oxKeSS5sKmw)
+- [Soft Lipa - 日本房間 Official Music Video](https://www.youtube.com/watch?v=37Zcwk9SvRU)
+- [粵語殘片](https://www.youtube.com/watch?v=T5vdSUf7uLg)
+- [万能青年旅店　秦皇島 (lyrics)](https://www.youtube.com/watch?v=Gxdvg5zqjkc)
+- [DSPS - 冬天再去見你 (Official Music Video)](https://www.youtube.com/watch?v=0io32VRxmQI)
+- [陳奕迅 Eason Chan - 七百年後 (Official Music Video)](https://www.youtube.com/watch?v=_NRf4HQw4MU)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
