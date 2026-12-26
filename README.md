@@ -80,10 +80,10 @@ studied in
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
 - [Soft Lipa - 日本房間 Official Music Video](https://www.youtube.com/watch?v=37Zcwk9SvRU)
-- [粵語殘片](https://www.youtube.com/watch?v=T5vdSUf7uLg)
-- [Love Summons](https://www.youtube.com/watch?v=jrIAOVvt1Q8)
-- [【顏社】國蛋 GorDoN - 飛行少女 Gina (Official Music Video)](https://www.youtube.com/watch?v=Q6ki1V8CrrU)
 - [陳奕迅Eason Chan《活著多好》[Lyrics MV]](https://www.youtube.com/watch?v=HheRowgf6rk)
+- [我不难过](https://www.youtube.com/watch?v=Ss1rR8s6KeM)
+- [陳奕迅 Eason Chan《低等動物》[Lyrics MV]](https://www.youtube.com/watch?v=QfGvtrK_9JU)
+- [王菲 Faye Wong - 約定 (Official Music Video)](https://www.youtube.com/watch?v=ygf2uiEUg64)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
