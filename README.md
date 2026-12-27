@@ -79,11 +79,11 @@ studied in
 ## 🎧 Music
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
-- [Soft Lipa - 日本房間 Official Music Video](https://www.youtube.com/watch?v=37Zcwk9SvRU)
-- [陳奕迅Eason Chan《活著多好》[Lyrics MV]](https://www.youtube.com/watch?v=HheRowgf6rk)
-- [我不难过](https://www.youtube.com/watch?v=Ss1rR8s6KeM)
-- [陳奕迅 Eason Chan《低等動物》[Lyrics MV]](https://www.youtube.com/watch?v=QfGvtrK_9JU)
-- [王菲 Faye Wong - 約定 (Official Music Video)](https://www.youtube.com/watch?v=ygf2uiEUg64)
+- [YOGEE NEW WAVES - Night Picnic (Official Music Video)](https://www.youtube.com/watch?v=H9xLsAgf_xg)
+- [徐佳瑩 LaLa Hsu【百年好合 Ever After】Official Music Video](https://www.youtube.com/watch?v=2eqgpUM4OSQ)
+- [曾沛慈 Pets Tseng - 不過失去了一點點 Just Lose It (Hurt so much) (官方版MV) - 八大綜合台戲劇「終極惡女」片尾曲](https://www.youtube.com/watch?v=7dKOb-dKAyg)
+- [衛蘭Janice Vidal - 傾城 Cover](https://www.youtube.com/watch?v=YrbZyAJYcjM)
+- [葡萄成熟時](https://www.youtube.com/watch?v=NCsVnmmNA3E)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
