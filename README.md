@@ -80,10 +80,10 @@ studied in
 
 <!-- YOUTUBE-MYMIX-LIST:START -->
 - [YOGEE NEW WAVES - Night Picnic (Official Music Video)](https://www.youtube.com/watch?v=H9xLsAgf_xg)
-- [富士山下](https://www.youtube.com/watch?v=7qeShSmmsNg)
+- [溫室雜草 Easy Weeds【亞細亞的完美人生 Asian Idiot】Official Music Video](https://www.youtube.com/watch?v=4DNRFl3yTRs)
+- [YeYe - ゆらゆら（Official Music Video）](https://www.youtube.com/watch?v=StkLx0e4f6c)
 - [葡萄成熟時](https://www.youtube.com/watch?v=NCsVnmmNA3E)
-- [陳奕迅 Eason Chan《低等動物》[Lyrics MV]](https://www.youtube.com/watch?v=QfGvtrK_9JU)
-- [陳奕迅 Eason Chan - 不要說話 (Official Music Video)](https://www.youtube.com/watch?v=Lzb33Ku8k_w)
+- [LUCKY TAPES - MOON  (Official Music Video)](https://www.youtube.com/watch?v=lavGP8BMLHo)
 <!-- YOUTUBE-MYMIX-LIST:END -->
 
 ⌛️Updates Daily. [How?](https://galenwong.github.io/blog/2020-08-16-youtube-mymix/)
